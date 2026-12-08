@@ -1,0 +1,7 @@
+name = "aura-bug-hub-relay"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+TARGET_REPO = "darce07/aura-releases"
+AURA_CLIENT_KEY = "aura-ingest-v1"
