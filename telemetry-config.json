@@ -1,5 +1,5 @@
 {
-  "enabled": false,
+  "enabled": true,
   "endpoint": "https://aura-bug-hub-relay.telemetry-hub.workers.dev",
   "clientKey": "aura-ingest-v1",
   "repo": "darce07/aura-releases",
@@ -7,6 +7,5 @@
     "bab1951cf085": "2.9.11",
     "45d0d2b76ee5": "2.9.11",
     "6e45f648f3d8": "2.9.11"
-  },
-  "notes": "Worker desplegado en Cloudflare Workers (plan Free sin tarjeta). Se activará enabled=true apenas guardes el secreto GITHUB_TOKEN en Cloudflare."
+  }
 }
