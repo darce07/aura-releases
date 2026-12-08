@@ -1,7 +1,7 @@
 {
   "enabled": false,
-  "endpoint": "",
+  "endpoint": "https://aura-bug-hub-relay.telemetry-hub.workers.dev",
   "clientKey": "aura-ingest-v1",
   "repo": "darce07/aura-releases",
-  "notes": "Para activar el envío automático desde todos los celulares Aura v2.9.10+ sin recompilar el APK, despliega telemetry-worker/worker.js en Cloudflare Workers, coloca aquí su URL https://... y cambia enabled a true."
+  "notes": "Worker desplegado en Cloudflare Workers. Se activará enabled=true en cuanto el secreto GITHUB_TOKEN esté guardado en Cloudflare."
 }
