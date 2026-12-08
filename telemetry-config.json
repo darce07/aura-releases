@@ -1,0 +1,7 @@
+{
+  "enabled": false,
+  "endpoint": "",
+  "clientKey": "aura-ingest-v1",
+  "repo": "darce07/aura-releases",
+  "notes": "Para activar el envío automático desde todos los celulares Aura v2.9.10+ sin recompilar el APK, despliega telemetry-worker/worker.js en Cloudflare Workers, coloca aquí su URL https://... y cambia enabled a true."
+}
